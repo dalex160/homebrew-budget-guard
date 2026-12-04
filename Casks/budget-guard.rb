@@ -1,6 +1,6 @@
 cask "budget-guard" do
-  version "2.0.1"
-  sha256 "f7c30309e82faf4bbe858a566ea24bbc3d0f960bd3907d882f574cb76fcc7de3"
+  version "2.0.2"
+  sha256 "c499c0403e8b6f80cec9f999c25340cf6856603fc715cc7febe390eac86f07cf"
 
   url "https://github.com/dalex160/claude-budget-watch/releases/download/v#{version}/BudgetGuard-#{version}.dmg"
   name "Budget Guard"
